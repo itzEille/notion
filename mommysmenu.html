@@ -15,6 +15,12 @@
 	<!-------->
 
 	<style>
+		:root{
+		  color-scheme: light dark; /* Tells browser to support both */
+ 	 	--bg-color: light-dark(white, #121212);
+		--text-color: light-dark(#333, #f5f5f5);
+		}
+		
 		* {
 			margin: 0;
 			padding: 0;
@@ -40,7 +46,7 @@
 		}
 
 		.background {
-			background-color: #ece5f0;
+			background-color: var(--bg-color);
 		}
 
 		.border {
